@@ -1,0 +1,4 @@
+[mcp]
+http = true
+auth_token = "d05bc8ce4df5c9118c6b6dc4352e3643"
+allowed_hosts = ["searxng.kidddjh1.prod.page"]
